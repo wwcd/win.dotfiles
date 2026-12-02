@@ -29,6 +29,7 @@ local ensure_installed = {
   "toml",
   "json",
   "yaml",
+  "ini",
   "xml",
   "diff",
   "dockerfile",
@@ -61,15 +62,14 @@ vim.api.nvim_create_autocmd('FileType', {
   desc = 'Start treesitter',
   group = vim.api.nvim_create_augroup('start_treesitter', { clear = true }),
   pattern = filetypes,
-  callback = ts_start,
+  callback = ts_start
 })
-
 
 require("nvim-treesitter-textobjects").setup {
   select = {
     lookahead = true,
-    include_surrounding_whitespace = false,
-  },
+    include_surrounding_whitespace = false
+  }
 }
 -- keymaps
 -- You can use the capture groups defined in `textobjects.scm`

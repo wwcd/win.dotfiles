@@ -7,7 +7,7 @@ require("lualine").setup({
     disabled_filetypes = {},
     icons_enabled = false,
     component_separators = { left = '', right = '|' },
-    section_separators = { left = '', right = '' },
+    section_separators = { left = '', right = '' }
   },
   extensions = { 'quickfix', 'fzf', "mason", 'outline', "git", "tree" },
   sections = {
@@ -16,6 +16,6 @@ require("lualine").setup({
     lualine_c = { { 'filename', path = 1 } },
     lualine_x = { { 'lsp_status', icon = '', symbols = { done = '' } }, 'filetype', 'fileformat', 'encoding' },
     lualine_y = { 'progress' },
-    lualine_z = { 'location' },
-  },
+    lualine_z = { 'location' }
+  }
 })
